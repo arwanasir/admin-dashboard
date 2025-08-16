@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+  
+}
+
+
+body , #searchbar , #prosec , #grids , #titles , #don , .lt {
+    display: flex;
+   
+}
+#sidebar{
+    width: 20%;
+    background-color: rgb(2, 148, 211);
+    color: #fff;
+    font-weight: bold;
+    font-size: large;
+}
+#mainpage{
+    width: 80%;
+    background-color: rgb(202, 212, 220);
+}
+#projects{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 200px);
+    gap:20px;
+    border: 1px rgb(202, 212, 220) solid;
+    width: 65%;
+}
+#announcements{
+    width: 25%;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap:60px;
+    border:1px rgb(202, 212, 220) solid; 
+    
+}
+
+#projects  div , #announcements  div{
+    border:1px #fff solid ;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px 5px 0 15px;
+    
+}
+#projects  .divs{
+    border-left:8px #f3c210 solid;
+}
+input , button{
+    border-radius: 14px;
+    border: 1px ghostwhite solid;
+}
+ img{
+    width: 28px;
+    height: 17px;
+    
+}
+#sidebar img{
+    filter: brightness(0)invert(1);
+
+}
+
+
+#dashboard{
+    font-size:xx-large;
+    margin:25px 0 40px 0;
+    
+}
+#dashboard  img{
+    width: 32px;
+    height: 25px;
+}
+#com{
+    margin-bottom: 60px;
+}
+.one{
+    margin-bottom: 15px;
+}
+
+input{
+    width: 540px;
+    margin-left: 3px;
+    background-color: rgb(202, 212, 220);
+}
+#alarm{
+    margin: 0 20px 0 50px;
+}
+#searchbar{
+    margin:0 0 20px 15px ;
+    padding-top: 20px;
+}
+#prosec {
+    padding:0 0 10px 15px;
+}
+.pro{
+    width: 50px;
+    height: 30px;
+    border: 2px #f3e710 solid;
+    border-radius: 50%;
+    background-image: url("icons/cartoon.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-right: 10px;
+}
+
+#btn{
+    margin-left: 500px;
+}
+button{
+    margin-left: 20px;
+    width: 80px;
+    height: 24px;
+    background-color: rgb(0, 179, 255);
+    
+}
+#projects{
+    margin-right: 20px;
+}
+#header{
+    background-color: #fff;
+}
+#grids{
+    margin:0 0 0 15px;
+}
+#yp , #ann{
+    padding:35px 0 10px 15px;
+    font-size:large;
+    font-weight: bold;
+}
+#ann{
+    margin-left: 580px;
+}
+#grids .p{
+    font-size: small;
+    color: rgb(146, 145, 145);
+    font-family:sans-serif;
+}
+
+#p1{
+    padding-bottom: 10px;
+}
+#hd{
+    padding-top: 10px;
+}
+.profile{
+    font-weight: bold;
+    font-size: large;
+}
+#don{
+    margin:15px 0 0 110px;
+}
+#last{
+    position: absolute;
+    top: -25px;   
+    left: 0;
+    margin-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+    color: #000;
+   
+}
+#rel{
+    align-items: center;
+    position: relative;
+   
+    
+}
+
+.non{
+    width: 15px;
+    height: 10px;
+    padding: 0;
+    margin: 0;
+    border: 2px rgb(248, 248, 15) solid;
+    border-radius: 50%;
+    margin-top: 20px;
+
+}
+.pf{
+    margin-bottom: 10px;
+}
